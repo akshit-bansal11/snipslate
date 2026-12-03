@@ -1,3 +1,5 @@
+> **Snipslate is now part of Flick.** Flick migrates your Snipslate settings and keys on first run and never deletes them. Get it at <https://github.com/akshit-bansal11/flick>.
+
 # Snipslate
 
 Snip any part of your screen and **translate it** with your own AI key, or **copy its text**. Like Snipping Tool, but for text.
